@@ -1,4 +1,4 @@
-module github.com/ThingsPanel/thingspanel-connector-kit/connectors/nmea0183
+module github.com/ThingsPanel/thingspanel-plugin-nmea0183
 
 go 1.22
 
